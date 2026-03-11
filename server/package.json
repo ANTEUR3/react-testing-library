@@ -1,0 +1,21 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "server for react-testing-library project for testing it graphql queries ",
+  "license": "ISC",
+  "author": "Younes",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.4.0",
+    "@graphql-tools/load-files": "^7.0.1",
+    "cors": "^2.8.6",
+    "graphql": "^16.13.1",
+    "graphql-tools": "^9.0.26",
+    "nodemon": "^3.1.14"
+  }
+}
